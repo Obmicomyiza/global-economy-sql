@@ -12,7 +12,7 @@ AND wdi_data.indicator_code LIKE '%NY.GDP.PCAP.PP.KD%'
 GROUP BY wdi_country.income_group
 ORDER BY Avg_y2024gdp DESC;
 
-/*Remember the mystery: wdi_data has 266 codes but wdi_country has only 265. 
+/*wdi_data has 266 codes but wdi_country has only 265. 
 Find the code that exists in wdi_data but has no match in wdi_country.*/
 
 SELECT DISTINCT d.country_code, d.country_name
