@@ -15,16 +15,30 @@
 ## Business questions
 
 ### 1. Which economies grew living standards fastest since 2000?
-<!-- TODO: 1-2 sentences on approach, then the top results (a small table is great). Query: sql/05_analysis.sql -->
+<!-- | Rank | Country    | Growth 2000–2024 |
+|------|------------|------------------|
+| 1    | Guyana     | 779%             |
+| 2    | China      | 486%             |
+| 3    | Armenia    | 338%             |
+| 4    | Georgia    | 323%             |
+| 5    | Azerbaijan | 291%             | -->
 
 ### 2. How big is the gap between income groups?
-<!-- TODO -->
+<!--  -->
 
 ### 3. Who are the top growers in each region?
-<!-- TODO -->
+<!-- East Asia and Pacific= China, Myanmar, Combodia
+     Europe And Central Asia= Armenia, Georgia, Azerbaijan
+     Latin America= Guyana, Panama, Dominican Republic
+     Middle East and North Africa= Malta, Morocco, Egypt
+     North America= United States, Canada, Bermuda
+     South Asia= India, Bangladesh, Bhutan
+     Sub-Saharan Africa= Ethiopia, Rwanda, Cabo Verde
+-->
 
 ### 4. How did the US economy handle COVID?
-<!-- TODO -->
+<!-- The US Economy did not handle Covid very well, as inflation rose to the highest level seen since the 70s
+-->
 
 ## Data cleaning and quality checks
 
